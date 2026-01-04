@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre Culturel Kahnawake - Dashboard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: white;
+            padding: 2rem;
+        }
+        .header {
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #4CAF50 0%, #81C784 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        .header .subtitle { color: rgba(255, 255, 255, 0.7); font-size: 1.1rem; }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: #4CAF50;
+        }
+        .stat-card .icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .stat-card .number { font-size: 3rem; font-weight: bold; color: #4CAF50; margin-bottom: 0.5rem; }
+        .stat-card .label { color: rgba(255, 255, 255, 0.7); font-size: 1rem; }
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .section h2 {
+            color: #4CAF50;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            border-bottom: 2px solid rgba(76, 175, 80, 0.3);
+            padding-bottom: 0.5rem;
+        }
+        .info-box {
+            background: rgba(33, 150, 243, 0.1);
+            border: 1px solid rgba(33, 150, 243, 0.3);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .info-box h3 { color: #2196F3; margin-bottom: 1rem; }
+        .info-list { list-style: none; }
+        .info-list li { padding: 0.5rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .info-list li:last-child { border-bottom: none; }
+        .logo-container { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+        .logo-fne { width: 80px; height: 80px; background: linear-gradient(135deg, #E63946, #1D9BF0); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; }
+        footer { text-align: center; padding: 2rem; color: rgba(255,255,255,0.5); }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo-container">
+            <div class="logo-fne">⚡</div>
+            <div>
+                <h1>Centre Culturel Kahnawake</h1>
+                <p class="subtitle">First Nations Electric | DR Electrique inc.</p>
+            </div>
+        </div>
+        <p class="subtitle">Dashboard de Gestion de Projet - Genie Electrique, Mecanique et Architectural</p>
+    </div>
+    <div class="stats-grid">
+        <div class="stat-card"><div class="icon">📄</div><div class="number">347</div><div class="label">Fichiers PDF</div></div>
+        <div class="stat-card"><div class="icon">📋</div><div class="number">30</div><div class="label">Change Orders</div></div>
+        <div class="stat-card"><div class="icon">🤖</div><div class="number">12</div><div class="label">Agents IA LENA</div></div>
+        <div class="stat-card"><div class="icon">📊</div><div class="number">3</div><div class="label">Disciplines</div></div>
+        <div class="stat-card"><div class="icon">🗂️</div><div class="number">353</div><div class="label">Fichiers Documentation</div></div>
+        <div class="stat-card"><div class="icon">⚡</div><div class="number">100%</div><div class="label">Systeme Operationnel</div></div>
+    </div>
+    <div class="section">
+        <div class="info-box">
+            <h3>Informations Projet</h3>
+            <ul class="info-list">
+                <li><strong>Client:</strong> Communaute de Kahnawake</li>
+                <li><strong>Entrepreneur:</strong> First Nations Electric / DR Electrique inc.</li>
+                <li><strong>Type:</strong> Construction neuve - Centre culturel</li>
+                <li><strong>Discipline Lead:</strong> Genie Electrique</li>
+            </ul>
+        </div>
+        <div class="info-box">
+            <h3>Codes et Normes Applicables</h3>
+            <ul class="info-list">
+                <li>Code Electricite Canada (CEC) 2018</li>
+                <li>National Electrical Code (NEC) 2020</li>
+                <li>Code Batiment Quebec (CBQ)</li>
+                <li>CSA C22.1 - Code canadien de electricite</li>
+            </ul>
+        </div>
+    </div>
+    <footer>
+        <p>2026 First Nations Electric | DR Electrique inc. | Alliance Industrielle</p>
+        <p>Propulse par LENA - Logique Electrique et Normalisation Automatisee</p>
+    </footer>
+</body>
+</html>
